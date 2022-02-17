@@ -9,3 +9,8 @@ Error: pngquant failed to build, make sure that libpng-dev is installed
 
 **Solution:**
 sudo apt-get install build-essential libpng-dev
+
+## Reloading .env.testing
+```bash
+php artisan config:cache --env=testing
+```
